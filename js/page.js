@@ -3,6 +3,7 @@ import { posts, postItem } from "./post-list.js";
 const $ = s => document.querySelector(s);
 const el = (tag, text, props = {}) => Object.assign(document.createElement(tag), { textContent: text ?? "" }, props);
 document.title = c.name;
+$("#full-name").textContent = c.fullName;
 document.querySelectorAll("[data-name]").forEach(n => (n.textContent = c.name));
 $("#bio").append(...c.bio.map(t => el("p", t)));
 $("#hobbies").append(...c.hobbies.map(x => {
@@ -75,7 +76,7 @@ function mark() {
 }
 addEventListener("scroll", mark, { passive: true }); addEventListener("resize", mark); mark();
 
-// The button fires the ship. Clicking the ship itself works too.
+// The button fires the ship.
 $("#fire").onclick = () => $("#ship").fire();
 
 // The "#1 fan" mark returns to the top, then fires once the ship is in view.

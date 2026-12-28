@@ -1,6 +1,7 @@
 // EVERYTHING YOU'LL WANT TO EDIT LIVES HERE. Save, then refresh the page.
 export default {
   name: "Jason Ngo",
+  fullName: "Jason Thinh Bao Ngo",   // the big greeting at the top
   // Where the "Contact me" buttons send people. This is public. Leave it empty ("") to hide the buttons.
   email: "jasonngo072803@gmail.com",
   // Your short description. One string per paragraph.
