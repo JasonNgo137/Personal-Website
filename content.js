@@ -1,6 +1,8 @@
 // EVERYTHING YOU'LL WANT TO EDIT LIVES HERE. Save, then refresh the page.
 export default {
   name: "Jason Ngo",
+  // Where the "Contact me" buttons send people. This is public. Leave it empty ("") to hide the buttons.
+  email: "jasonngo072803@gmail.com",
   // Your short description. One string per paragraph.
   bio: [
     "I’m a Computer Science student at the University of Georgia, graduating in fall 2027. Right now I’m really interested in Rust. A lot of people I admire code in it, and I want to learn to use it for everything.",
@@ -15,7 +17,7 @@ export default {
       "Coursework: Systems Programming, Software Development (CSCI 1302), Data Structures.",
     ], skills: ["Java", "C", "C++"] },
     { size: "medium", title: "Hackathon participant", place: "Deadlock Night Shift hackathon", dates: "December 2026", details: [
-      "Built Gravekeeper, a community Discord bot, on my own from start to finish.",
+      "Built Gravekeeper, a community Discord bot, as a one-person team with help from Claude.",
       "Worked through several challenges, and learned how to design an app’s architecture and how to create and manage its data storage.",
     ], skills: ["Python", "discord.py", "SQLite", "Problem solving"] },
     { title: "Student worker, dining hall", place: "Joe Frank Harris Commons, UGA", dates: "August 2026 to present", details: ["Cook and rotate through several positions, working with the team to keep the food we serve safe."], skills: ["Teamwork", "Organization"] },
@@ -42,7 +44,7 @@ export default {
   projects: [
     {
       name: "Gravekeeper",
-      summary: "A community-driven Discord bot I built solo for the Deadlock Night Shift hackathon. Members earn XP and points by chatting, joining voice and playing Deadlock, then climb ranks and spend points in a shop. It checks logged games against match data, and runs its own leaderboard website.",
+      summary: "A community-driven Discord bot I built for the Deadlock Night Shift hackathon as a one-person team, with help from Claude. Members earn XP and points by chatting, joining voice and playing Deadlock, then climb ranks and spend points in a shop. It checks logged games against match data, and runs its own leaderboard website.",
       skills: ["Python", "discord.py", "SQLite", "APIs", "HTML and CSS", "Git and GitHub"],
       url: "https://github.com/JasonNgo137/gravekeeper",
     },
@@ -58,13 +60,13 @@ export default {
   // Blog posts. Write each one in posts/<slug>.md, then add a line here. Dates are year-month-day.
   // They sort themselves by date. The home page shows the newest 3 titles, and blog.html shows them all.
   posts: [
+    { slug: "buildingGraveKeeper", title: "Building Gravekeeper", date: "2026-12-28", summary: "The Discord bot I made for the Deadlock Night Shift hackathon." },
     { slug: "hello", title: "Hello, and welcome aboard", date: "2026-12-28", summary: "Who I am, why there’s a spaceship, and what I’ll write about." },
   ],
 
   // Links with an empty url stay hidden.
   links: [
     { label: "GitHub", url: "https://github.com/JasonNgo137" },
-    { label: "LinkedIn", url: "" },
-    { label: "Email", url: "" },   // "mailto:you@example.com"
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/jason-ngo-b43a8520a/" },
   ],
 };
