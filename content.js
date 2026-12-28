@@ -1,6 +1,6 @@
 // EVERYTHING YOU'LL WANT TO EDIT LIVES HERE. Save, then refresh the page.
 export default {
-  name: "Jason",
+  name: "Jason Ngo",
   // Your short description. One string per paragraph.
   bio: [
     "I’m a Computer Science student at the University of Georgia, graduating in fall 2027. Lately I’ve been building Gravekeeper, a Discord bot for the Deadlock community.",
