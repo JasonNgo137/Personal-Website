@@ -14,7 +14,7 @@ export default {
       "Expected graduation: fall 2027.",
       "Coursework: Systems Programming, Software Development (CSCI 1302), Data Structures.",
     ], skills: ["Java", "C", "C++"] },
-    { size: "medium", title: "Solo hackathon developer", place: "Deadlock Night Shift hackathon", dates: "December 2026", details: [
+    { size: "medium", title: "Hackathon participant", place: "Deadlock Night Shift hackathon", dates: "December 2026", details: [
       "Built Gravekeeper, a community Discord bot, on my own from start to finish.",
       "Worked through several challenges, and learned how to design an app’s architecture and how to create and manage its data storage.",
     ], skills: ["Python", "discord.py", "SQLite", "Problem solving"] },
