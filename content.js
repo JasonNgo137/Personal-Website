@@ -48,11 +48,11 @@ export default {
     },
   ],
 
-  // The "Off duty" list under About me. Add, remove or reorder as you like.
+  // The "Shore leave" list under About me. Add, remove or reorder as you like.
   hobbies: [
+    { name: "Gaming", note: "My favorite online games are Halo Infinite and Deadlock, and I love being part of the gaming community, especially esports. When I want to slow down, it’s strategy games like Total War: Warhammer, RimWorld and Bannerlord." },
     { name: "Team Liquid", note: "Add a line: when you started watching, or the match you still bring up." },
     { name: "Legend of the Galactic Heroes", note: "Add a line: your favorite character, or why it stuck with you." },
-    { name: "Another hobby", note: "Add a line about it." },
   ],
 
   // Each post is a file at posts/<slug>.md. Newest first.
