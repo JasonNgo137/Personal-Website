@@ -1,10 +1,10 @@
 // EVERYTHING YOU'LL WANT TO EDIT LIVES HERE. Save, then refresh the page.
 export default {
-  name: "Jason",
+  name: "Jason Ngo",
   // Your short description. One string per paragraph.
   bio: [
-    "I’m a Computer Science student at the University of Georgia, graduating in fall 2027. Lately I’ve been building Gravekeeper, a Discord bot for the Deadlock community.",
-    "I’ve also worked on the event side of competitive gaming, as a tournament referee. I speak English and Vietnamese.",
+    "I’m a Computer Science student at the University of Georgia, graduating in fall 2027. Right now I’m really interested in Rust. A lot of people I admire code in it, and I want to learn to use it for everything.",
+    "I also really love esports, and I’ve worked behind the scenes as a tournament referee. I speak English and Vietnamese.",
   ],
 
   // Jobs, school, clubs, shown in this order. "skills" links each entry to the skills list below.
@@ -14,7 +14,7 @@ export default {
       "Expected graduation: fall 2027.",
       "Coursework: Systems Programming, Software Development (CSCI 1302), Data Structures.",
     ], skills: ["Java", "C", "C++"] },
-    { size: "medium", title: "Solo hackathon developer", place: "Deadlock Night Shift hackathon", dates: "December 2026", details: [
+    { size: "medium", title: "Hackathon participant", place: "Deadlock Night Shift hackathon", dates: "December 2026", details: [
       "Built Gravekeeper, a community Discord bot, on my own from start to finish.",
       "Worked through several challenges, and learned how to design an app’s architecture and how to create and manage its data storage.",
     ], skills: ["Python", "discord.py", "SQLite", "Problem solving"] },
@@ -48,11 +48,11 @@ export default {
     },
   ],
 
-  // The "Off duty" list under About me. Add, remove or reorder as you like.
+  // The "Side quests" list under About me. Add, remove or reorder as you like.
   hobbies: [
-    { name: "Team Liquid", note: "Add a line: when you started watching, or the match you still bring up." },
-    { name: "Legend of the Galactic Heroes", note: "Add a line: your favorite character, or why it stuck with you." },
-    { name: "Another hobby", note: "Add a line about it." },
+    { name: "Gaming", note: "Halo Infinite and Deadlock online, and strategy games like Total War: Warhammer, RimWorld and Bannerlord. I love being part of the gaming community, especially esports." },
+    { name: "Team Liquid", note: "It started with StarCraft II, watching TaeJa and TLO. I got really into the team in 2018, right before their historic 2019 in League and CS:GO, and that CS:GO run was insane to watch. I used to yell “Stewie2K!” while pushing smokes in Critical Ops on my phone." },
+    { name: "Legend of the Galactic Heroes", note: "I watched it in high school and had a blast. It’s a very old anime, but I love the space opera, the battles and the characters. Yang Wen-li is my favorite character of all time." },
   ],
 
   // Each post is a file at posts/<slug>.md. Newest first.
