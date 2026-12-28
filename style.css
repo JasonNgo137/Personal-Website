@@ -22,7 +22,7 @@ h1{font-size:clamp(3.2rem,6.5vw,5.5rem);line-height:.88}
 #bio{max-width:58ch;margin-top:10px;font-size:1.15rem}#bio p+p{margin-top:.8em}
 .off{font-size:1.9rem;color:var(--beam);margin:34px 0 6px}
 #hobbies{list-style:none;padding:0;max-width:58ch}#hobbies li{padding:12px 0;border-top:1px solid #2f5a9c}#hobbies strong,#hobbies span{display:block}#hobbies strong{font-weight:600}
-.experience{background:var(--foam);color:var(--ink);padding:clamp(72px,10vw,130px) 0}.experience :focus-visible{outline-color:var(--blue)}
+.experience{background:var(--foam);color:var(--ink);padding:clamp(56px,7vw,90px) 0}.experience :focus-visible{outline-color:var(--blue)}
 .record{display:grid;grid-template-columns:minmax(260px,1fr) 1.7fr;gap:clamp(32px,6vw,80px);margin-top:40px;align-items:start}
 .skills{position:sticky;top:96px}#skill-status{font-weight:600;color:var(--blue)}
 .skills h3{font-size:1.6rem;margin:22px 0 10px}.row{display:flex;flex-wrap:wrap;gap:8px}
@@ -30,6 +30,9 @@ h1{font-size:clamp(3.2rem,6.5vw,5.5rem);line-height:.88}
 #jobs,#project-list{list-style:none;padding:0}
 #jobs>li{padding:24px 0;border-top:1px solid #a9c6ea;transition:opacity .25s}#jobs>li:last-child{border-bottom:1px solid #a9c6ea}
 #jobs h3,#project-list h3{font-size:2.1rem}#jobs ul{padding-left:1.1em;margin:10px 0}.dates{float:right;color:#365d92}.place{font-weight:600}
+#jobs .medium{padding:16px 0}#jobs .medium h3{font-size:1.6rem}#jobs .medium ul{margin:6px 0}
+#jobs .small{padding:10px 0;font-size:.95rem}#jobs .small h3{display:inline;font-size:1.25rem;margin-right:10px}#jobs .small .place{display:inline;font-weight:400;color:#365d92}
+#jobs .small ul{list-style:none;padding:0;margin:2px 0 0}#jobs .small .uses{display:none}
 .uses{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.95rem;margin-top:10px}.uses .on{font-weight:600;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}
 .dim{opacity:.4}
 #certs{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;margin-top:36px}#certs[hidden]{display:none}#certs h3{font-size:1.6rem}

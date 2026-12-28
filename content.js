@@ -7,29 +7,26 @@ export default {
     "I’ve also worked on the event side of competitive gaming, as a tournament referee. I speak English and Vietnamese.",
   ],
 
-  // Jobs, school, clubs. Newest first. "skills" links each entry to the skills list below.
+  // Jobs, school, clubs, shown in this order. "skills" links each entry to the skills list below.
+  // Entries are small by default. Add  size: "big"  for school or an internship, or  size: "medium"  for in between.
   experience: [
-    { title: "Solo hackathon developer", place: "Deadlock Night Shift hackathon", dates: "December 2026", details: [
-      "Entered on my own and built Gravekeeper, a community Discord bot, from start to finish.",
-      "Worked through several challenges without a team to lean on.",
-      "Learned how to design an app’s architecture, and how to create and manage its data storage.",
+    { size: "big", title: "BS in Computer Science", place: "University of Georgia, Athens, GA", dates: "2025 to present", details: [
+      "Expected graduation: fall 2027.",
+      "Coursework: Systems Programming, Software Development (CSCI 1302), Data Structures.",
+    ], skills: ["Java", "C", "C++"] },
+    { size: "medium", title: "Solo hackathon developer", place: "Deadlock Night Shift hackathon", dates: "December 2026", details: [
+      "Built Gravekeeper, a community Discord bot, on my own from start to finish.",
+      "Worked through several challenges, and learned how to design an app’s architecture and how to create and manage its data storage.",
     ], skills: ["Python", "discord.py", "SQLite", "Problem solving"] },
-    { title: "Student worker, dining hall", place: "Joe Frank Harris Commons, University of Georgia", dates: "August 2026 to present", details: [
-      "Cook eggs, burgers and other food, and rotate through several different positions each day.",
-      "Work with other students and staff to make sure the food we serve is safe.",
-    ], skills: ["Teamwork", "Organization"] },
-    { title: "Tournament referee and event staff", place: "Esport Engine, Atlanta, GA", dates: "May 2026", details: [
-      "Was a point of contact between tournament directors and professional players at a four-day event.",
-      "Passed on instructions and updates, and helped players with event procedures.",
-    ], skills: ["Communication", "Organization", "Teamwork"] },
-    { title: "BS in Computer Science", place: "University of Georgia, Athens, GA", dates: "2025 to present", details: ["Expected graduation: fall 2027."], skills: [] },
-    { title: "Undergraduate studies", place: "University of North Georgia, Gainesville, GA", dates: "2022 to 2024", details: ["Completed coursework before transferring to the University of Georgia."], skills: [] },
+    { title: "Student worker, dining hall", place: "Joe Frank Harris Commons, UGA", dates: "August 2026 to present", details: ["Cook and rotate through several positions, working with the team to keep the food we serve safe."], skills: ["Teamwork", "Organization"] },
+    { title: "Tournament referee and event staff", place: "Esport Engine, Atlanta, GA", dates: "May 2026", details: ["Point of contact between tournament directors and professional players at a four-day event."], skills: ["Communication", "Organization", "Teamwork"] },
+    { title: "Undergraduate studies", place: "University of North Georgia", dates: "2022 to 2024", details: ["Completed coursework before transferring to UGA."], skills: [] },
     { title: "Deli clerk", place: "Publix, Gainesville, GA", dates: "May to November 2022", details: ["Helped customers and worked with the team in a fast-paced environment."], skills: ["Communication", "Customer service", "Teamwork"] },
   ],
 
   // Rename the groups and skills. Spell each skill the same way everywhere.
   skills: {
-    "Code": ["Python", "HTML and CSS"],
+    "Code": ["Java", "C", "C++", "Python", "HTML and CSS"],
     "Tools and data": ["discord.py", "SQLite", "APIs", "Git and GitHub"],
     "Working with people": ["Communication", "Teamwork", "Customer service", "Organization", "Problem solving"],
   },

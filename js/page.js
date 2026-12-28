@@ -17,7 +17,7 @@ $("#posts").append(...c.posts.map(p => {
 const picks = names => { const p = el("p", "", { className: "uses" }); p.append(...names.map(n => el("span", n))); return p; };
 const tagged = []; // everything a skill can highlight
 $("#jobs").append(...c.experience.map(x => {
-  const li = el("li"), ul = el("ul"); ul.append(...x.details.map(d => el("li", d)));
+  const li = el("li", "", { className: x.size ?? "small" }), ul = el("ul"); ul.append(...x.details.map(d => el("li", d)));
   li.append(el("p", x.dates, { className: "dates" }), el("h3", x.title), el("p", x.place, { className: "place" }), ul, picks(x.skills));
   tagged.push({ node: li, skills: x.skills, type: "role" }); return li;
 }));
