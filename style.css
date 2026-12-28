@@ -91,3 +91,10 @@ footer{padding:36px 0}footer .wrap{display:flex;justify-content:space-between;fl
 .nav nav{margin-left:auto}.nav .contact{padding:9px 16px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;pointer-events:auto}.actions .contact{padding:13px 22px}
 @media(max-width:760px){.nav .contact{display:none}}
+#contact-box{margin:auto;width:min(460px,100% - 32px);border:0;border-radius:12px;padding:0;background:#fff;color:var(--ink)}#contact-box::backdrop{background:rgb(4 22 51/.8)}
+#contact-box .box{padding:22px 24px 20px}#contact-box .top{display:flex;justify-content:space-between;align-items:center;gap:16px}#contact-box h2{font-size:2.2rem;margin:0}
+#contact-box .address{margin:14px 0 18px;font-size:1.2rem;font-weight:600;overflow-wrap:anywhere;user-select:all}
+#contact-box .options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#contact-box button,#contact-box .options a{border:1px solid #6f9bd6;border-radius:6px;background:#fff;color:var(--ink);font-weight:600;text-align:center;text-decoration:none;padding:11px 14px}
+#contact-box button:hover,#contact-box .options a:hover{background:#cfe2fa}#contact-box .main{background:var(--blue);border-color:var(--blue);color:#fff}#contact-box .main:hover{background:var(--navy)}
+#contact-box .status{min-height:1.6em;margin:12px 0 0}#contact-box :focus-visible{outline-color:var(--blue)}
