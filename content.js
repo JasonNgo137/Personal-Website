@@ -48,7 +48,7 @@ export default {
     },
   ],
 
-  // The "Shore leave" list under About me. Add, remove or reorder as you like.
+  // The "Side quests" list under About me. Add, remove or reorder as you like.
   hobbies: [
     { name: "Gaming", note: "Halo Infinite and Deadlock online, and strategy games like Total War: Warhammer, RimWorld and Bannerlord. I love being part of the gaming community, especially esports." },
     { name: "Team Liquid", note: "It started with StarCraft II, watching TaeJa and TLO. I got really into the team in 2018, right before their historic 2019 in League and CS:GO, and that CS:GO run was insane to watch. I used to yell “Stewie2K!” while pushing smokes in Critical Ops on my phone." },
