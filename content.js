@@ -21,7 +21,7 @@ export default {
       "Built Gravekeeper, a community Discord bot, as a one-person team with help from Claude.",
       "Worked through several challenges, and learned how to design an app’s architecture and how to create and manage its data storage.",
     ], skills: ["Python", "discord.py", "SQLite", "Problem solving"] },
-    { title: "Student worker, dining hall", place: "Joe Frank Harris Commons, UGA", dates: "August 2026 to present", details: ["Cook and rotate through several positions, working with the team to keep the food we serve safe."], skills: ["Teamwork", "Organization"] },
+    { title: "Student Assistant, Dining Services", place: "Joe Frank Harris Commons, UGA", dates: "August 2026 to present", details: ["Cook and rotate through several positions, working with the team to keep the food we serve safe."], skills: ["Teamwork", "Organization"] },
     { title: "Tournament referee and event staff", place: "Esport Engine, Atlanta, GA", dates: "May 2026", details: ["Point of contact between tournament directors and professional players at a four-day event."], skills: ["Communication", "Organization", "Teamwork"] },
     { title: "Undergraduate studies", place: "University of North Georgia", dates: "2022 to 2024", details: ["Completed coursework before transferring to UGA."], skills: [] },
     { title: "Deli clerk", place: "Publix, Gainesville, GA", dates: "May to November 2022", details: ["Helped customers and worked with the team in a fast-paced environment."], skills: ["Communication", "Customer service", "Teamwork"] },
