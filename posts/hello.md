@@ -1,10 +1,9 @@
-Hello! I’m Jason, a Computer Science student at the University of Georgia. This is my first post on my new website.
+Hello! I’m Jason, a Computer Science student at the University of Georgia. This is my first blog post on my new website.
 
-## Why there’s a spaceship
+## Who am i
+So My name is Jason Ngo, I chose computer science cause i always loved the novelty of programming and always though of building things as such a cool idea. Why there is a spaceship on the front page? Thats the flagship that yang wen li is on, the hyperion and the 13th fleet of the series called "Legend of the Galactic Heroes" its my favorite anime series and it really is my favorite franchise so I had to have it on my website alongside the team liquid stuff which is also my favorite esports team. 
 
-Legend of the Galactic Heroes is one of my favorite series. I watched it in high school, and I love the space battles, so I wanted a ship at the top of my site that fires when you press a button. Go back to the home page and try **Fire a volley** if you haven’t yet.
 
-It took a few tries to get here. The first version had a whole space battle and a 3D version of me in a uniform. The 3D me was horrible, so it had to go. I built the site with help from Claude, and a lot of the work was deciding what to cut.
 
 ## What I’ll write about
 
@@ -12,6 +11,4 @@ It took a few tries to get here. The first version had a whole space battle and 
 - Learning Rust, which I want to use for everything
 - Esports and games, probably with some Team Liquid in there
 
-Next up is how I built Gravekeeper, the Discord bot I made on my own for a hackathon.
 
-Thanks for reading!
