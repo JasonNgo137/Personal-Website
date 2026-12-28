@@ -87,3 +87,8 @@ $("#fan").onclick = () => {
     else if (performance.now() < until) requestAnimationFrame(wait);
   })();
 };
+
+// Clicking the round photo opens the full one. It only downloads when someone asks for it.
+const photoView = $("#photo-view");
+$("#photo").onclick = () => { photoView.querySelector("img").src = "jason-full.jpg"; photoView.showModal(); };
+photoView.onclick = () => photoView.close();
