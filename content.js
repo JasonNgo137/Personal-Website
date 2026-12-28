@@ -3,8 +3,8 @@ export default {
   name: "Jason Ngo",
   // Your short description. One string per paragraph.
   bio: [
-    "I’m a Computer Science student at the University of Georgia, graduating in fall 2027. Lately I’ve been building Gravekeeper, a Discord bot for the Deadlock community.",
-    "I’ve also worked on the event side of competitive gaming, as a tournament referee. I speak English and Vietnamese.",
+    "I’m a Computer Science student at the University of Georgia, graduating in fall 2027. Right now I’m really interested in Rust. A lot of people I admire code in it, and I want to learn to use it for everything.",
+    "I also really love esports, and I’ve worked behind the scenes as a tournament referee. I speak English and Vietnamese.",
   ],
 
   // Jobs, school, clubs, shown in this order. "skills" links each entry to the skills list below.
