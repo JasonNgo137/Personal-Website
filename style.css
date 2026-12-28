@@ -78,3 +78,11 @@ footer{padding:36px 0}footer .wrap{display:flex;justify-content:space-between;fl
 .brand:hover::after,.brand:focus-visible::after{opacity:1;animation-play-state:running}
 @keyframes ripple{to{background-position-x:28px}}
 @media(prefers-reduced-motion:reduce){.brand::after{animation:none}}
+/* tiny scrollbar under the top menu when it doesn't fit, on computers only */
+@media(hover:hover) and (pointer:fine){
+.nav nav{scrollbar-width:auto}
+.nav nav::-webkit-scrollbar{display:block;height:5px}
+.nav nav::-webkit-scrollbar-track{background:#ffffff1a;border-radius:3px}
+.nav nav::-webkit-scrollbar-thumb{background:var(--beam);border-radius:3px}
+@supports not selector(::-webkit-scrollbar){.nav nav{scrollbar-width:thin;scrollbar-color:var(--beam) #ffffff1a}}
+}
