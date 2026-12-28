@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jason</title><meta name="description" content="Jason's experience, projects and writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Saira+Extra+Condensed:wght@600;700;800&display=swap" rel="stylesheet"><link rel="icon" href="crest.svg"><link rel="stylesheet" href="style.css">
+</head><body>
+<header class="nav"><a class="brand" href="#top" id="fan" title="Back to the top, and fire"><img src="team-liquid.png" alt="Team Liquid" width="42" height="42"><span>#1 fan</span></a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#blog">Blog</a></nav></header>
+<main id="top">
+<section class="hero"><div class="wrap intro"><h1>Hi, I’m <span data-name></span></h1><button class="fire" id="fire">Fire a volley</button></div>
+  <volley-ship id="ship" interval="0" alt="Blue starship with a small escort fleet"></volley-ship></section>
+<section class="about" id="about"><div class="wrap"><div><h2>About me</h2><div><div id="bio"></div><h3 class="off">Off duty</h3><ul id="hobbies"></ul></div></div></div></section>
+<section class="experience" id="experience"><div class="wrap"><h2>Experience and skills</h2>
+  <div class="record"><div class="skills"><p id="skill-status" aria-live="polite"></p><div id="skills"></div></div><ol id="jobs"></ol></div>
+  <div id="certs"><h3>Certifications</h3><ul id="cert-list"></ul></div></div></section>
+<section class="projects" id="projects"><div class="wrap"><h2>Projects</h2><ul id="project-list"></ul></div></section>
+<section class="blog" id="blog"><div class="wrap"><h2>Blog</h2><ul id="posts"></ul></div></section>
+</main>
+<dialog id="cert-view" aria-labelledby="cert-name"><div class="cert-head"><div><h3 id="cert-name"></h3><p id="cert-meta"></p></div><button id="cert-close">Close</button></div><img id="cert-image" alt=""><p id="cert-missing" hidden>This picture couldn’t be loaded.</p><a id="cert-link">Verify this certification</a></dialog>
+<footer><div class="wrap"><span data-name></span><div id="links"></div></div></footer>
+<noscript><p>This site needs JavaScript to load its content.</p></noscript>
+<script type="module" src="js/page.js"></script><script src="ship/volley-ship.js"></script>
+</body></html>
