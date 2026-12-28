@@ -50,9 +50,9 @@ export default {
 
   // The "Shore leave" list under About me. Add, remove or reorder as you like.
   hobbies: [
-    { name: "Gaming", note: "My favorite online games are Halo Infinite and Deadlock, and I love being part of the gaming community, especially esports. When I want to slow down, it’s strategy games like Total War: Warhammer, RimWorld and Bannerlord." },
-    { name: "Team Liquid", note: "Add a line: when you started watching, or the match you still bring up." },
-    { name: "Legend of the Galactic Heroes", note: "Add a line: your favorite character, or why it stuck with you." },
+    { name: "Gaming", note: "Halo Infinite and Deadlock online, and strategy games like Total War: Warhammer, RimWorld and Bannerlord. I love being part of the gaming community, especially esports." },
+    { name: "Team Liquid", note: "It started with StarCraft II, watching TaeJa and TLO. I got really into the team in 2018, right before their historic 2019 in League and CS:GO, and that CS:GO run was insane to watch. I used to yell “Stewie2K!” while pushing smokes in Critical Ops on my phone." },
+    { name: "Legend of the Galactic Heroes", note: "I watched it in high school and had a blast. It’s a very old anime, but I love the space opera, the battles and the characters. Yang Wen-li is my favorite character of all time." },
   ],
 
   // Each post is a file at posts/<slug>.md. Newest first.
