@@ -55,9 +55,10 @@ export default {
     { name: "Legend of the Galactic Heroes", note: "I watched it in high school and had a blast. It’s a very old anime, but I love the space opera, the battles and the characters. Yang Wen-li is my favorite character of all time." },
   ],
 
-  // Each post is a file at posts/<slug>.md. Newest first.
+  // Blog posts. Write each one in posts/<slug>.md, then add a line here. Dates are year-month-day.
+  // They sort themselves by date. The home page shows the newest 3 titles, and blog.html shows them all.
   posts: [
-    { slug: "building-this-site", title: "How this site works", date: "2026-12-27", summary: "How to add a post." },
+    { slug: "hello", title: "Hello, and welcome aboard", date: "2026-12-28", summary: "Who I am, why there’s a spaceship, and what I’ll write about." },
   ],
 
   // Links with an empty url stay hidden.

@@ -51,10 +51,12 @@ h1{font-size:clamp(2.7rem,4.6vw,4rem);line-height:.95}h1 [data-name]{white-space
 #project-list>li{background:var(--abyss);border-radius:10px;padding:26px;transition:opacity .25s}#project-list h3{margin-bottom:8px}#project-list .uses{color:var(--beam)}#project-list a{display:inline-block;margin-top:14px;font-weight:600}
 .blog{background:var(--foam);color:var(--ink);padding:clamp(72px,10vw,130px) 0}.blog :focus-visible,.reading :focus-visible{outline-color:var(--blue)}
 #posts{list-style:none;padding:0;margin-top:36px}
-#posts a{display:grid;grid-template-columns:150px 1fr;gap:4px 24px;padding:24px 0;border-top:1px solid #a9c6ea;text-decoration:none}
-#posts h3{font-size:2.2rem}#posts a:hover h3{color:var(--blue);text-decoration:underline;text-decoration-thickness:3px}#posts time,.article time{color:#365d92}#posts p{grid-column:2}
+#posts a{display:grid;grid-template-columns:180px 1fr;gap:4px 24px;padding:24px 0;border-top:1px solid #a9c6ea;text-decoration:none}
+#posts .post-title{font-size:2.2rem}#posts a:hover .post-title{color:var(--blue);text-decoration:underline;text-decoration-thickness:3px}#posts time,.article time{color:#365d92}#posts p{grid-column:2}
 footer{padding:36px 0}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}#links{display:flex;gap:22px}
-.reading{background:var(--foam);color:var(--ink)}.reading .nav{color:var(--foam)}.reading .nav :focus-visible{outline-color:var(--beam)}
+.reading{min-height:100vh;background:var(--foam);color:var(--ink)}.reading .nav{color:var(--foam)}.reading .nav :focus-visible{outline-color:var(--beam)}
+.blog #posts a{padding:14px 0}.blog #posts .post-title{font-size:1.7rem}.all-posts{display:inline-block;margin-top:24px;color:var(--blue);font-weight:600}
+.blog-page{width:min(860px,100% - 40px);margin:auto;padding:140px 0 100px}.blog-page h1{font-size:clamp(3.4rem,9vw,5.5rem)}
 .article{width:min(680px,100% - 40px);margin:auto;padding:140px 0 100px}.article h1{font-size:clamp(3.4rem,9vw,5.5rem);margin:0 0 12px}.article time{display:block;margin-bottom:36px}
 .article :is(p,ul,ol,pre,blockquote){margin:0 0 1.2em}.article h2{font-size:2.5rem;margin:1.3em 0 .4em}.article h3{font-size:1.9rem;margin:1.2em 0 .4em}
 .article code{background:#cfe2fa;padding:.1em .35em;border-radius:4px;font-size:.9em}.article pre{background:var(--abyss);color:var(--foam);padding:18px 20px;border-radius:8px;overflow:auto}.article pre code{background:none;padding:0}
