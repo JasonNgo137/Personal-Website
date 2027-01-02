@@ -1,6 +1,8 @@
 import c from "../content.js";
-// Every post, newest first.
-export const posts = [...c.posts].sort((a, b) => b.date.localeCompare(a.date));
+// Posts come from content.js plus posts/index.json, which the editor in write.html saves to. Newest first.
+const saved = await fetch("posts/index.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : [])).catch(() => []);
+export const mergePosts = list => [...new Map([...c.posts, ...list].map(p => [p.slug, p])).values()].sort((a, b) => b.date.localeCompare(a.date));
+export const posts = mergePosts(saved);
 export function postItem(p, heading = "h3") {
   const add = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
   const li = document.createElement("li"), a = document.createElement("a"), title = add(heading, p.title);

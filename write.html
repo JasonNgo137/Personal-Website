@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Write | Jason Ngo</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; form-action 'none'; base-uri 'none'"><meta name="robots" content="noindex"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Saira+Extra+Condensed:wght@600;700;800&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="beret.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css">
+</head><body class="studio"><header class="nav"><a class="brand" href="index.html"><img src="beret.svg" alt="" width="42" height="42"><span>#1 fan</span></a><nav aria-label="Private"><a href="focus.html">Focus</a><a href="write.html" aria-current="true">Write</a><a href="activity.html">Flight log</a></nav><button type="button" class="logout" id="logout" hidden>Log out</button></header>
+<main class="studio-page"><div id="login"></div><div id="app" hidden><h1>Write</h1>
+<form id="editor"><div class="fields"><label>Post <select id="pick"></select></label><label>Date <input type="date" id="date" required></label></div>
+<label>Title <input id="title" required maxlength="120" autocomplete="off"></label><label>Summary <input id="summary" maxlength="200" autocomplete="off"></label>
+<div class="panes"><label>Text <textarea id="body" required spellcheck="true"></textarea></label><div><span class="label">Preview</span><div class="article" id="preview"></div></div></div>
+<div class="controls"><button class="fire" id="publish">Publish</button><p id="status" role="status"></p></div>
+<p class="note">## makes a heading, **bold**, *italics*, [words](https://link). Leave a blank line between paragraphs. Drafts stay in this browser until you publish.</p></form></div></main>
+<script type="module" src="js/write.js"></script></body></html>

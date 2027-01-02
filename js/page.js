@@ -65,7 +65,7 @@ $("#cert-list").append(...certs.map(x => {
 }));
 
 // Top bar: mark the section being read.
-const links = [...document.querySelectorAll(".nav nav a")], sections = links.map(a => $(a.hash));
+const links = [...document.querySelectorAll(".nav nav a[href^='#']")], sections = links.map(a => $(a.hash));
 function mark() {
   const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
   let now = -1; sections.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .4) now = i; }); if (end) now = links.length - 1;
