@@ -31,7 +31,7 @@ function draw() {
   $("#clock").textContent = text; document.title = t.end ? `${text} ${NAMES[t.mode]}` : "Focus | Jason Ngo";
   const label = t.end ? "Pause" : t.left < t.total ? "Resume" : "Start"; if ($("#start").textContent !== label) $("#start").textContent = label;
   document.querySelectorAll("[data-mode]").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === t.mode));
-  const task = classes().find(x => x.id === t.task), now = t.mode === "focus" ? (task ? `Working on ${task.name}` : "Add a class to start counting") : "Take a break. You earned it.";
+  const task = classes().find(x => x.id === t.task), now = t.mode === "focus" ? (task ? `Working on ${task.name}` : "Add a task to start counting") : "Take a break. You earned it.";
   if ($("#now").textContent !== now) $("#now").textContent = now;
   $("#start").disabled = t.mode === "focus" && !task;
   eyes.set(Date.now() < cheer ? "done" : !t.end ? "standby" : t.mode === "focus" ? "focus" : "rest", t.end ? 1 - left / t.total : 0);
@@ -42,7 +42,7 @@ function drawData() {
   $("#tasks").replaceChildren(...list.map(x => {
     const li = document.createElement("li"), pick = document.createElement("button"), name = document.createElement("span"), n = document.createElement("span"), gone = document.createElement("button");
     pick.type = gone.type = "button"; pick.className = "pick"; gone.className = "gone"; pick.setAttribute("aria-pressed", x.id === t.task);
-    name.textContent = x.name; n.textContent = `${countFor(data, x)} / ${x.goal}`; gone.textContent = "Remove"; gone.setAttribute("aria-label", `Remove ${x.name}`);
+    name.textContent = x.name; n.textContent = countFor(data, x); gone.textContent = "Remove"; gone.setAttribute("aria-label", `Remove ${x.name}`);
     pick.append(name, n); pick.onclick = () => { t.task = x.id; keep(); drawData(); };
     gone.onclick = () => { if (confirm(`Remove ${x.name} from your list? Its pomodoros stay in your stats.`)) { change({ task: { id: x.id, gone: true } }); save(); } };
     li.append(pick, gone); return li;
@@ -71,7 +71,7 @@ requireLogin(() => {
   for (const m in len) { const i = $(`#len-${m}`); i.value = len[m]; i.onchange = () => { if (!i.checkValidity() || !i.value) return (i.value = len[m]); len[m] = Math.round(i.value); localStorage.setItem("focus.lengths", JSON.stringify(len)); if (m === t.mode && !t.end && t.left === t.total) setMode(m); }; }
   $("#add-task").onsubmit = e => {
     e.preventDefault(); const name = $("#task-name").value.trim(); if (!name) return;
-    change({ task: { id: crypto.randomUUID().slice(0, 8), name, goal: Number($("#task-goal").value) } }); e.target.reset(); save();
+    change({ task: { id: crypto.randomUUID().slice(0, 8), name } }); e.target.reset(); save();
   };
   $("#retry").onclick = save; addEventListener("online", save);
   addEventListener("storage", e => { if (e.key === "focus.timer" && e.newValue) { t = JSON.parse(e.newValue); drawData(); } });

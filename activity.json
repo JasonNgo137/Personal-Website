@@ -1,10 +1,10 @@
 {
   "tasks": [
-    { "id": "java", "name": "Java learning", "goal": 10, "before": 4 },
-    { "id": "ds", "name": "DS", "goal": 100, "before": 45 },
-    { "id": "stat", "name": "STAT", "goal": 100, "before": 33 },
-    { "id": "systems", "name": "Systems", "goal": 100, "before": 43 },
-    { "id": "rust", "name": "Rust textbook", "goal": 100, "before": 0 }
+    { "id": "java", "name": "Java learning", "before": 4 },
+    { "id": "ds", "name": "DS", "before": 45 },
+    { "id": "stat", "name": "STAT", "before": 33 },
+    { "id": "systems", "name": "Systems", "before": 43 },
+    { "id": "rust", "name": "Rust textbook", "before": 0 }
   ],
   "sessions": []
 }

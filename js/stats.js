@@ -32,7 +32,7 @@ export function renderStats(root, data) {
   if (!subjects.some(t => t.id === picked)) picked = null;
   const head = el("div", "chart-head"), tabs = el("div", "ranges"); tabs.setAttribute("role", "group"); tabs.setAttribute("aria-label", "Time range");
   for (const r in RANGES) { const b = el("button", "", RANGES[r]); b.type = "button"; b.dataset.range = r; b.setAttribute("aria-pressed", r === range); b.onclick = () => { range = r; redraw(`[data-range=${r}]`); }; tabs.append(b); }
-  head.append(el("h2", "", "Time by subject"), tabs);
+  head.append(el("h2", "", "Time by task"), tabs);
   const list = el("ul", "subjects");
   subjects.forEach((t, i) => {
     const li = el("li"), b = el("button"), bar = el("span", "bar"), fill = el("b"); b.type = "button"; b.dataset.subject = i;
@@ -48,7 +48,7 @@ export function renderStats(root, data) {
   const subject = data.tasks.find(t => t.id === picked && picked !== null), most = Math.max(...weeks.map(w => w.n)), step = [1, 2, 5, 10, 20, 50, 100].find(x => most / x <= 4) || 200, max = Math.max(step * 2, Math.ceil(most / step) * step);
   const label = w => `Week of ${short(w.start)}: ${plural(w.n)}, ${hours(w.minutes)}${subject ? `. ${subject.name}: ${w.mine}` : ""}`;
   const legend = el("p", "legend");
-  if (subject) legend.append(el("i", "mine"), subject.name, el("i", "rest"), "Everything else"); else legend.textContent = "Pick a subject above to see which weeks you worked on it.";
+  if (subject) legend.append(el("i", "mine"), subject.name, el("i", "rest"), "Everything else"); else legend.textContent = "Pick a task above to see which weeks you worked on it.";
   const idle = most ? `${plural(weeks.reduce((a, w) => a + w.n, 0))} in the last ${WEEKS} weeks` : "No dated pomodoros yet. The first bar appears after the next one is logged.";
   const plot = el("div", "plot"), read = el("p", "readout", idle); plot.setAttribute("role", "img"); plot.setAttribute("aria-label", `Bar chart of pomodoros per week. ${idle}. The numbers are in the table below.`);
   for (let v = 0; v <= max; v += step) { const g = el("span", "tick", v); g.style.bottom = (v / max) * 100 + "%"; plot.append(g); }
