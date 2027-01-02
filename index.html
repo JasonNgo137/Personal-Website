@@ -4,11 +4,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Saira+Extra+Condensed:wght@600;700;800&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="beret.svg"><link rel="stylesheet" href="style.css">
 </head><body>
 <header class="nav"><a class="brand" href="#top" id="fan" title="Back to the top, and fire"><img src="beret.svg" alt="" width="42" height="42"><span>#1 fan</span></a>
-<nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#blog">Blog</a><a href="activity.html">Flight log</a></nav><a class="contact" data-contact>Contact me</a></header>
+<nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#blog">Blog</a><a href="focus.html" data-login>Log in</a></nav><a class="contact" data-contact>Contact me</a></header>
 <main id="top">
 <section class="hero"><div class="wrap intro"><h1>HEY! My name is <span id="full-name"></span>!</h1><div class="actions"><button class="fire" id="fire">Fire a volley</button><a class="contact" data-contact>Contact me</a></div></div>
   <volley-ship id="ship" interval="0" alt="Blue starship with a small escort fleet"></volley-ship></section>
-<section class="about" id="about"><div class="wrap"><div><div class="me"><h2>About me</h2><button type="button" class="photo" id="photo" aria-label="See the full photo of Jason"><img src="jason.jpg" alt="Jason smiling in glasses, a black suit and a blue tie" width="400" height="400"></button></div><div><div id="bio"></div><p class="learning">I’m working through the Rust textbook right now. <a href="activity.html">Follow my progress in my flight log</a></p><h3 class="off">Side quests</h3><ul id="hobbies"></ul></div></div></div></section>
+<section class="about" id="about"><div class="wrap"><div><div class="me"><h2>About me</h2><button type="button" class="photo" id="photo" aria-label="See the full photo of Jason"><img src="jason.jpg" alt="Jason smiling in glasses, a black suit and a blue tie" width="400" height="400"></button></div><div><div id="bio"></div><p class="learning">I’m working through the Rust textbook right now.</p><h3 class="off">Side quests</h3><ul id="hobbies"></ul></div></div></div></section>
 <section class="experience" id="experience"><div class="wrap"><h2>Experience and skills</h2>
   <div class="record"><div class="skills"><p id="skill-status" aria-live="polite"></p><div id="skills"></div></div><ol id="jobs"></ol></div>
   <div id="certs"><h3>Certifications</h3><ul id="cert-list"></ul></div></div></section>
@@ -18,7 +18,7 @@
 <dialog id="photo-view" aria-label="Full photo of Jason"><img alt="Jason in a black suit, adjusting a blue tie, in front of a white wall" width="720" height="1086"><button type="button">Close</button></dialog>
 <dialog id="cert-view" aria-labelledby="cert-name"><div class="cert-head"><div><h3 id="cert-name"></h3><p id="cert-meta"></p></div><button id="cert-close">Close</button></div><img id="cert-image" alt=""><p id="cert-missing" hidden>This picture couldn’t be loaded.</p><a id="cert-link">Verify this certification</a></dialog>
 <div class="waves" aria-hidden="true"><svg class="w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 44q180 -56 360 0t360 0t360 0t360 0t360 0t360 0t360 0t360 0V120H0Z"/></svg><svg class="w2" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 62q180 -48 360 0t360 0t360 0t360 0t360 0t360 0t360 0t360 0V120H0Z"/></svg><svg class="w3" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 82q180 -40 360 0t360 0t360 0t360 0t360 0t360 0t360 0t360 0V120H0Z"/></svg></div>
-<footer><div class="wrap"><span data-name></span><div id="links"><a data-contact="address"></a><a class="login-link" href="focus.html">Log in</a></div></div></footer>
+<footer><div class="wrap"><span data-name></span><div id="links"><a data-contact="address"></a></div></div></footer>
 <noscript><p>This site needs JavaScript to load its content.</p></noscript>
 <script type="module" src="js/contact.js"></script><script type="module" src="js/page.js"></script><script src="ship/volley-ship.js"></script>
 </body></html>
