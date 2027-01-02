@@ -1,5 +1,5 @@
 import c from "../content.js";
-import { posts, postItem } from "./post-list.js";
+import { posts, postItem, showPosts } from "./post-list.js";
 const $ = s => document.querySelector(s);
 const el = (tag, text, props = {}) => Object.assign(document.createElement(tag), { textContent: text ?? "" }, props);
 document.title = c.name;
@@ -10,7 +10,7 @@ $("#hobbies").append(...c.hobbies.map(x => {
   const li = el("li"); li.append(el("strong", x.name), el("span", x.note)); return li;
 }));
 $("#links").append(...c.links.filter(l => l.url).map(l => el("a", l.label, { href: l.url })));
-$("#posts").append(...posts.slice(0, 3).map(p => postItem({ ...p, summary: "" }))); // titles only; blog.html has the rest
+showPosts($("#posts"), posts.slice(0, 3).map(p => postItem({ ...p, summary: "" }))); $(".all-posts").hidden = !posts.length; // titles only; blog.html has the rest
 const picks = names => { const p = el("p", "", { className: "uses" }); p.append(...names.map(n => el("span", n))); return p; };
 const tagged = []; // everything a skill can highlight
 $("#jobs").append(...c.experience.map(x => {

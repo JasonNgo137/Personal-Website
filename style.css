@@ -107,3 +107,4 @@ footer{padding:36px 0}footer .wrap{display:flex;justify-content:space-between;fl
 #contact-box .status{min-height:1.6em;margin:12px 0 0}#contact-box :focus-visible{outline-color:var(--blue)}
 /* quiet login in the home page footer */
 .jason-login{margin-left:16px;font-size:.85rem;color:#7f9cc9;text-decoration:none}.jason-login:hover{color:var(--beam);text-decoration:underline}
+.all-posts[hidden]{display:none}.no-posts{margin-top:20px;font-size:1.15rem}
