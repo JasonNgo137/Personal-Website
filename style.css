@@ -25,7 +25,7 @@ h1{font-size:clamp(2.7rem,4.6vw,4rem);line-height:.95}#full-name{white-space:now
 #photo-view{margin:auto;max-width:none;max-height:none;overflow:hidden;border:0;padding:0;background:none;cursor:zoom-out}#photo-view::backdrop{background:rgb(4 22 51/.88)}
 #photo-view img{display:block;width:auto;height:auto;max-width:calc(100vw - 32px);max-height:calc(100dvh - 48px);border-radius:10px}
 #photo-view button{position:absolute;top:12px;right:12px;border:0;border-radius:6px;background:#fff;color:var(--ink);font-weight:600;padding:10px 16px}#photo-view button:hover{background:#cfe2fa}
-#bio{max-width:58ch;margin-top:10px;font-size:1.15rem}#bio p+p{margin-top:.8em}.learning{max-width:58ch;margin-top:.8em;font-size:1.15rem}
+#bio{max-width:58ch;margin-top:10px;font-size:1.15rem}#bio p+p{margin-top:.8em}.learning{max-width:58ch;margin-top:.8em;font-size:1.15rem}.learning a{color:var(--beam);font-weight:600}
 .off{font-size:1.5rem;color:var(--beam);margin:24px 0 4px}
 #hobbies{list-style:none;padding:0;font-size:.92rem;line-height:1.5}#hobbies li{padding:8px 0;border-top:1px solid #2f5a9c}#hobbies strong,#hobbies span{display:block}#hobbies strong{font-weight:600}
 .experience{background:var(--foam);color:var(--ink);padding:clamp(56px,7vw,90px) 0}.experience :focus-visible{outline-color:var(--blue)}

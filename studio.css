@@ -33,8 +33,17 @@
 .classes h2,.my-stats>h2{font-size:2.8rem;margin-bottom:14px}#tasks{list-style:none;padding:0}#tasks li{display:flex;align-items:stretch;gap:6px;margin-bottom:8px}
 .pick{flex:1;min-width:0;display:flex;justify-content:space-between;gap:14px;text-align:left;border:2px solid transparent;border-radius:8px;background:var(--abyss);padding:14px 16px;font-weight:600;overflow-wrap:anywhere}.pick span:last-child{flex:none;font-weight:400;font-variant-numeric:tabular-nums}.pick:hover{border-color:#2f5a9c}.pick[aria-pressed=true]{border-color:var(--beam)}
 .gone{border:0;border-radius:8px;background:none;padding:0 10px;font-size:.9rem;color:#b5d3f5}.gone:hover{background:var(--blue);color:#fff}
-#add-task{display:grid;grid-template-columns:1fr 90px;gap:10px;margin-top:20px}#add-task button{grid-column:1/-1;border:0;border-radius:6px;background:var(--blue);font-weight:600;padding:11px}#add-task button:hover{background:#1a63cc}
+#add-task{display:grid;gap:10px;margin-top:20px}#add-task button{grid-column:1/-1;border:0;border-radius:6px;background:var(--blue);font-weight:600;padding:11px}#add-task button:hover{background:#1a63cc}
 #sync{min-height:1.6em;margin:8px 0}.my-stats{margin-top:72px}
 #editor{display:grid;gap:18px;margin-top:24px}.fields{display:grid;grid-template-columns:1fr 200px;gap:18px}.panes{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panes>*{min-width:0}#body{height:460px;resize:vertical;line-height:1.6}.label{font-weight:600}
 #preview{width:auto;height:460px;margin:6px 0 0;padding:24px;overflow:auto;border-radius:6px;background:var(--foam);color:var(--ink);overflow-wrap:anywhere}#preview h1{font-size:2.6rem}
 @media(max-width:760px){.desk,.panes,.fields{grid-template-columns:minmax(0,1fr)}.studio-page,.activity-page{padding-top:92px}#preview{height:auto;min-height:160px}#body{height:320px}.totals{gap:16px 32px}}
+/* Habits */
+.week-bar{display:flex;align-items:center;gap:16px;margin:20px 0 28px}#week{min-width:9.5em;text-align:center;font-weight:600}.quiet:disabled{opacity:.4;cursor:default;background:none}
+#habits{list-style:none;padding:0;max-width:760px}#habits li{padding:18px 0;border-top:1px solid #2f5a9c}
+.habit-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:12px}.habit-head h2{font-size:1.9rem;overflow-wrap:anywhere}.habit-head .met{color:var(--beam);font-weight:600}.habit-head .gone{margin-left:auto;padding:6px 10px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.days button{display:flex;flex-direction:column;align-items:center;padding:10px 0;border:2px solid transparent;border-radius:8px;background:var(--abyss);min-width:0;font-size:.85rem;line-height:1.35}.days strong{font-size:1.1rem;font-weight:600}
+.days button:hover:enabled{border-color:#6f9bd6}.days .today{border-color:#6f9bd6}.days button:disabled{opacity:.4;cursor:default}.days [aria-pressed=true]{background:var(--beam);color:#031229}
+#add-habit{display:grid;grid-template-columns:1fr 130px auto;gap:12px;align-items:end;max-width:760px;margin-top:28px}
+.to-focus{display:inline-block;margin-bottom:18px;padding:9px 16px;border:1px solid #6f9bd6;border-radius:6px;color:var(--blue);font-weight:600;text-decoration:none}.to-focus:hover{background:#cfe2fa}
+@media(max-width:760px){.week-bar{justify-content:space-between;gap:8px}#week{min-width:0}#add-habit{grid-template-columns:1fr}.days{gap:4px}}

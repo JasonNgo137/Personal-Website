@@ -32,7 +32,7 @@ async function run() {
     const next = apply(data, ops), n = ops.filter(o => o.session).length;
     let sha = file?.sha;
     if (!file) { await ensureBranch(BRANCH); sha = (await readFile(FILE, BRANCH))?.sha; }
-    try { await saveFile(FILE, JSON.stringify(next, null, 1) + "\n", n ? `Log ${n} pomodoro${n > 1 ? "s" : ""}` : "Update classes", sha, BRANCH); }
+    try { await saveFile(FILE, JSON.stringify(next, null, 1) + "\n", n ? `Log ${n} pomodoro${n > 1 ? "s" : ""}` : "Update tasks", sha, BRANCH); }
     catch (e) { if (e.status === 409 && tries < 3) continue; throw e; } // another device saved first: read again and retry
     const done = new Set(ops.map(o => o.key));
     store(BASE, next); store(OPS, load(OPS, []).filter(o => !done.has(o.key)));
