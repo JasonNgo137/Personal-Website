@@ -1,7 +1,7 @@
 import c from "../content.js";
 import { key } from "./github.js";
-// Once Jason is logged in, the "Log in" link becomes a shortcut to the focus page.
-if (key()) document.querySelectorAll("[data-login]").forEach(a => (a.textContent = "Focus"));
+// Only Jason, once logged in, gets a shortcut to the focus page in the top bar.
+if (key()) document.querySelector(".nav nav").append(Object.assign(document.createElement("a"), { href: "focus.html", textContent: "Focus" }));
 // "Contact me" opens a small box, so it works even when a visitor has no email app set up.
 const add = (tag, props, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 const triggers = document.querySelectorAll("[data-contact]");
