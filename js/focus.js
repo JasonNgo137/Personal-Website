@@ -44,7 +44,7 @@ function drawData() {
     pick.type = gone.type = "button"; pick.className = "pick"; gone.className = "gone"; pick.setAttribute("aria-pressed", x.id === t.task);
     name.textContent = x.name; n.textContent = `${countFor(data, x)} / ${x.goal}`; gone.textContent = "Remove"; gone.setAttribute("aria-label", `Remove ${x.name}`);
     pick.append(name, n); pick.onclick = () => { t.task = x.id; keep(); drawData(); };
-    gone.onclick = () => { if (confirm(`Remove ${x.name} from your list? Its pomodoros stay on the calendar.`)) { change({ task: { id: x.id, gone: true } }); save(); } };
+    gone.onclick = () => { if (confirm(`Remove ${x.name} from your list? Its pomodoros stay in your stats.`)) { change({ task: { id: x.id, gone: true } }); save(); } };
     li.append(pick, gone); return li;
   }));
   renderStats($("#stats"), data); draw();

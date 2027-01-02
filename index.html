@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Saira+Extra+Condensed:wght@600;700;800&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="beret.svg"><link rel="stylesheet" href="style.css">
 </head><body>
 <header class="nav"><a class="brand" href="#top" id="fan" title="Back to the top, and fire"><img src="beret.svg" alt="" width="42" height="42"><span>#1 fan</span></a>
-<nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#blog">Blog</a><a href="focus.html" data-login>Log in</a></nav><a class="contact" data-contact>Contact me</a></header>
+<nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#blog">Blog</a></nav><a class="contact" data-contact>Contact me</a></header>
 <main id="top">
 <section class="hero"><div class="wrap intro"><h1>HEY! My name is <span id="full-name"></span>!</h1><div class="actions"><button class="fire" id="fire">Fire a volley</button><a class="contact" data-contact>Contact me</a></div></div>
   <volley-ship id="ship" interval="0" alt="Blue starship with a small escort fleet"></volley-ship></section>
@@ -18,7 +18,7 @@
 <dialog id="photo-view" aria-label="Full photo of Jason"><img alt="Jason in a black suit, adjusting a blue tie, in front of a white wall" width="720" height="1086"><button type="button">Close</button></dialog>
 <dialog id="cert-view" aria-labelledby="cert-name"><div class="cert-head"><div><h3 id="cert-name"></h3><p id="cert-meta"></p></div><button id="cert-close">Close</button></div><img id="cert-image" alt=""><p id="cert-missing" hidden>This picture couldn’t be loaded.</p><a id="cert-link">Verify this certification</a></dialog>
 <div class="waves" aria-hidden="true"><svg class="w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 44q180 -56 360 0t360 0t360 0t360 0t360 0t360 0t360 0t360 0V120H0Z"/></svg><svg class="w2" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 62q180 -48 360 0t360 0t360 0t360 0t360 0t360 0t360 0t360 0V120H0Z"/></svg><svg class="w3" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 82q180 -40 360 0t360 0t360 0t360 0t360 0t360 0t360 0t360 0V120H0Z"/></svg></div>
-<footer><div class="wrap"><span data-name></span><div id="links"><a data-contact="address"></a></div></div></footer>
+<footer><div class="wrap"><span><span data-name></span><a class="jason-login" href="focus.html">Jason’s login</a></span><div id="links"><a data-contact="address"></a></div></div></footer>
 <noscript><p>This site needs JavaScript to load its content.</p></noscript>
 <script type="module" src="js/contact.js"></script><script type="module" src="js/page.js"></script><script src="ship/volley-ship.js"></script>
 </body></html>

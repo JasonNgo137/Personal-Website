@@ -105,3 +105,5 @@ footer{padding:36px 0}footer .wrap{display:flex;justify-content:space-between;fl
 #contact-box button,#contact-box .options a{border:1px solid #6f9bd6;border-radius:6px;background:#fff;color:var(--ink);font-weight:600;text-align:center;text-decoration:none;padding:11px 14px}
 #contact-box button:hover,#contact-box .options a:hover{background:#cfe2fa}#contact-box .main{background:var(--blue);border-color:var(--blue);color:#fff}#contact-box .main:hover{background:var(--navy)}
 #contact-box .status{min-height:1.6em;margin:12px 0 0}#contact-box :focus-visible{outline-color:var(--blue)}
+/* quiet login in the home page footer */
+.jason-login{margin-left:16px;font-size:.85rem;color:#7f9cc9;text-decoration:none}.jason-login:hover{color:var(--beam);text-decoration:underline}
