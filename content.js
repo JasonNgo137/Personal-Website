@@ -61,8 +61,6 @@ export default {
   // Blog posts. Write each one in posts/<slug>.md, then add a line here. Dates are year-month-day.
   // They sort themselves by date. The home page shows the newest 3 titles, and blog.html shows them all.
   posts: [
-    { slug: "buildingGraveKeeper", title: "Building Gravekeeper", date: "2026-12-28", summary: "The Discord bot I made for the Deadlock Night Shift hackathon." },
-    { slug: "hello", title: "Hello, and welcome aboard", date: "2026-12-28", summary: "Who I am, why there’s a spaceship, and what I’ll write about." },
   ],
 
   // Links with an empty url stay hidden.

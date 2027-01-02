@@ -13,3 +13,8 @@ export function postItem(p, heading = "h3") {
   a.append(time, title); if (p.summary) a.append(add("p", p.summary));
   li.append(a); return li;
 }
+// Shows a line in place of the list while there are no posts.
+export function showPosts(ul, items) {
+  if (items.length) return ul.append(...items);
+  const p = document.createElement("p"); p.className = "no-posts"; p.textContent = "No posts yet. Check back soon."; ul.replaceWith(p);
+}
