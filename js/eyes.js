@@ -1,7 +1,7 @@
-// Blue pixel eyes on a 128 x 64 screen, the size of a common ESP32 display.
+// Navy pixel eyes on a 128 x 64 screen, the size of a common ESP32 display.
 // Each mood is just numbers, so the same table can be reused on the real screen later.
 // w, h: eye size. r: corner. lid: how closed the top is. slant: focused brow. smile: happy curve from below.
-const W = 128, H = 64, COLOR = [92, 200, 255];
+const W = 128, H = 64, COLOR = [12, 30, 60]; // Team Liquid navy, on a white screen
 export const MOODS = {
   standby: { w: 34, h: 32, r: 11, lid: 0.34, slant: 0, smile: 0, label: "Blue eyes on standby" },
   focus: { w: 36, h: 34, r: 9, lid: 0.16, slant: 11, smile: 0, label: "Blue eyes, focused" },

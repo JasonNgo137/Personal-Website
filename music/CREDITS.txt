@@ -1,0 +1,15 @@
+Music credits
+
+Dvorak, Symphony No. 8, Op. 88, 3rd movement (dvorak-8-3.mp3)
+DuPage Symphony Orchestra, conducted by Barbara Schubert.
+License: Creative Commons Attribution 3.0 United States, https://creativecommons.org/licenses/by/3.0/us/
+Source: https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k,_Antonin_%E2%80%94_Symphony_No._8,_Op._88_%E2%80%94_3._allegretto_grazioso.ogg
+Changes: converted to MP3.
+
+Dvorak, Symphony No. 9 "From the New World", 1st movement (new-world-1.mp3)
+Recording from Musopen, released to the public domain.
+Source: Wikimedia Commons, "Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - i. adagio - allegro molto.ogg"
+
+Everything else: Beethoven, Brahms, Mozart, Mendelssohn and Tchaikovsky
+Recorded by Musopen (https://musopen.org) and released to the public domain.
+Source: https://archive.org/details/MusopenCollectionAsFlac
